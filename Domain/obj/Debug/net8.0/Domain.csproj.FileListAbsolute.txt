@@ -1,0 +1,12 @@
+/Users/apple/Desktop/MyApp/Domain/bin/Debug/net8.0/Domain.deps.json
+/Users/apple/Desktop/MyApp/Domain/bin/Debug/net8.0/Domain.dll
+/Users/apple/Desktop/MyApp/Domain/bin/Debug/net8.0/Domain.pdb
+/Users/apple/Desktop/MyApp/Domain/obj/Debug/net8.0/Domain.GeneratedMSBuildEditorConfig.editorconfig
+/Users/apple/Desktop/MyApp/Domain/obj/Debug/net8.0/Domain.AssemblyInfoInputs.cache
+/Users/apple/Desktop/MyApp/Domain/obj/Debug/net8.0/Domain.AssemblyInfo.cs
+/Users/apple/Desktop/MyApp/Domain/obj/Debug/net8.0/Domain.csproj.CoreCompileInputs.cache
+/Users/apple/Desktop/MyApp/Domain/obj/Debug/net8.0/Domain.dll
+/Users/apple/Desktop/MyApp/Domain/obj/Debug/net8.0/refint/Domain.dll
+/Users/apple/Desktop/MyApp/Domain/obj/Debug/net8.0/Domain.pdb
+/Users/apple/Desktop/MyApp/Domain/obj/Debug/net8.0/ref/Domain.dll
+/Users/apple/Desktop/MyApp/Domain/obj/Debug/net8.0/Domain.csproj.Up2Date

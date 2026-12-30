@@ -1,0 +1,11 @@
+{
+  "version": 2,
+  "dgSpecHash": "VOUd3+qgFjg=",
+  "success": true,
+  "projectFilePath": "/Users/apple/Desktop/MyApp/Domain/Domain.csproj",
+  "expectedPackageFiles": [
+    "/Users/apple/.nuget/packages/microsoft.netcore.app.ref/8.0.34/microsoft.netcore.app.ref.8.0.34.nupkg.sha512",
+    "/Users/apple/.nuget/packages/microsoft.aspnetcore.app.ref/8.0.34/microsoft.aspnetcore.app.ref.8.0.34.nupkg.sha512"
+  ],
+  "logs": []
+}
